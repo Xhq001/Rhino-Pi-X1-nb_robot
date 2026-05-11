@@ -1,0 +1,44 @@
+# Secrets
+robot/.env
+*.env
+.env.local
+.env.*.local
+*.local
+
+# Local agent/editor metadata
+.agents/
+.codex/
+AGENTS.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+
+# Runtime artifacts
+robot/artifacts/
+robot/Package/NB/cache/
+robot/Package/NB/outputs/
+robot/Package/yolo26/python/detected_results.jpg
+
+# Native/build outputs
+aidvoice/asr/build/
+robot/Utils/bin/test_asr
+*.o
+*.so
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.log

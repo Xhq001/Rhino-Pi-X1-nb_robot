@@ -1,0 +1,12 @@
+# System Python target: Python 3.10.12 on aarch64
+# Keep only direct project dependencies here.
+# QNN / AidLite runtime is required for NB / YOLO board-side inference,
+# but it is vendor-provided and should be installed separately instead of pip.
+
+anthropic==0.97.0
+gradio==6.13.0
+numpy==2.2.6
+onnxruntime==1.23.2
+opencv-python==4.13.0.92
+pyserial==3.5
+python-dotenv==1.2.2
